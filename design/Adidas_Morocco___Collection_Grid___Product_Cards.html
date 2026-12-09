@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adidas Morocco — Collection Grid &amp; Product Cards</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52fad3cd8c59f079===../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0A0A0A',
+        'on-obsidian': '#F5F1EA',
+        'off-white': '#F5F1EA',
+        'on-off-white': '#0A0A0A',
+        'sand': '#E4D6BE',
+        'on-sand': '#0A0A0A',
+        'terracotta': '#C1663F',
+        'on-terracotta': '#0A0A0A',
+        'majorelle': '#3B4FC4',
+        'on-majorelle': '#FFFFFF',
+        'olive': '#4A5240',
+        'on-olive': '#F5F1EA',
+        'primary': '#3B4FC4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DEE0FF',
+        'on-primary-container': '#000F5D',
+        'secondary': '#C1663F',
+        'on-secondary': '#0A0A0A',
+        'secondary-container': '#FFDBCE',
+        'on-secondary-container': '#370E00',
+        'tertiary': '#4A5240',
+        'on-tertiary': '#F5F1EA',
+        'surface': '#F5F1EA',
+        'on-surface': '#0A0A0A',
+        'surface-container-low': '#EFE1C8',
+        'surface-container': '#E4D6BE',
+        'surface-container-high': '#D2C5AD',
+        'surface-dark': '#0A0A0A',
+        'on-surface-dark': '#F5F1EA',
+        'surface-dark-elevated': '#161616',
+        'on-surface-dark-elevated': '#F5F1EA',
+        'muted-dark': '#9B8F7A',
+        'muted-light': '#4F4634',
+        'outline': '#817662',
+        'outline-dark': '#2E303C',
+        'outline-light': '#D2C5AD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit-1': '8px',
+        'unit-2': '16px',
+        'unit-3': '24px',
+        'unit-4': '32px',
+        'unit-6': '48px',
+        'unit-8': '64px',
+        'unit-12': '96px',
+        'unit-16': '128px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['88px', { lineHeight: '92px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'reveal': '700ms',
+        'float-slow': '3000ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+        'float-slow': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'float-slow': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    .tilt-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .tilt-card-media {
+      transform: translateZ(18px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased m-0 p-0">
+  <section class="bg-surface text-on-surface py-unit-12">
+    <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-unit-3 mb-unit-6">
+        <div>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-majorelle">Flagship Capsule</span>
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface mt-unit-1">
+            Medina Gallery Editions
+          </h2>
+        </div>
+        <div class="flex items-center gap-unit-2">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-light">Bag: <strong id="block-bag-count" class="tabular-nums text-on-surface">0</strong></span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-unit-3 items-stretch">
+        <!-- Product 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+          <div>
+            <div class="tilt-card-media overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUn8MHikE-XTj8GmzUOH2jooNtz53LZWqD8dZKmj_bGGUSbQazY_KVr6GPTT5zsDnD1FfOtekxwOg7xQXmYzNf23WcY4pvixc2vAM2nH5WVrcGQPdiia_CVheKvDNBxpky_NfTFMxNryoFYwg2onyUhjOHju7W2D_K49_T773QJKlKhqT7dFE8McAk5SKHnMmKOHYX9Wmz65O-9fxCQnBDiZhwP2LVMannorxEUxJG1tBP27SzEncoQnfpyR2w" alt="Adidas Samba Medina in warm Moroccan sand suede with terracotta stripes" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="f5398ddee877cc08===../images/product_samba_medina.jpg">
+            </div>
+            <header class="flex flex-col gap-unit-1 mb-unit-1">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">1,450 MAD</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Samba Medina</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">Sand suede upper with glazed terracotta three-stripes and natural gum sole.</p>
+          </div>
+          <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-olive">Originals</span>
+            <button type="button" data-add-bag="Samba Medina" class="magnetic-btn px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+              <span data-design-text-token="label-lg">Add to bag</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+          <div>
+            <div class="tilt-card-media overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTr4-WEbrKGcRJzCGAGpLCfFrnNGrgPbcHK36IdQnb8rBVucgSeKabjuhyNCx6YVqOat5DZ62z4y2CzdeyfQbec0wFdMj4uaG4GqOH3kNZctbCDLU0hN6KENFH4_rZJVBZIAshN07SBlx5XHlP6rHr2_MDViOUBs2v8cFnS-ikCk3GfzaIdkKTNCqnADO-n-fFrqn-eKiDh_6t1baPeUYZDwXNAMwLVoEYyYOiAQ6UdB1H7hpVhc9hP3zF_soilSAYwgQ" alt="Adidas Gazelle Majorelle in deep Majorelle blue suede with off-white stripes" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="e9fdb0766a9e18df===../images/product_gazelle_majorelle.jpg">
+            </div>
+            <header class="flex flex-col gap-unit-1 mb-unit-1">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">1,350 MAD</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Gazelle Majorelle</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">Cobalt Majorelle suede inspired by Jardin Majorelle with off-white leather lining.</p>
+          </div>
+          <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-majorelle">Originals</span>
+            <button type="button" data-add-bag="Gazelle Majorelle" class="magnetic-btn px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+              <span data-design-text-token="label-lg">Add to bag</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+          <div>
+            <div class="tilt-card-media overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwu2atq17-Yu_64NS933M3GP9XL57jTthft9bpjLNp_kwD_vhdklEJEOt1miuSk9NDp9mlIjLQhiIzU-e3CVr5Lxx7wz8FdktQfkdgEfdVMjra4Z7he9K3hWLsh3kkUHGrJLCewuYxZHQrFSjOjJomgj8C13OMSKiWEpBtsN_x-80850kfCE0cqIpHdH5tqvp2e5AqcdFnzZ9YMl5rxDd0aF6td5FNbKO2kHBaObrqe8VkE1WAxvRipft86ZjNTFAHNg" alt="Adidas Ultraboost Atlas in matte obsidian and Atlas olive knit" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="e9d5076ce9ee303f===../images/product_ultraboost_atlas.jpg">
+            </div>
+            <header class="flex flex-col gap-unit-1 mb-unit-1">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">2,100 MAD</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Ultraboost Atlas</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">Engineered Primeknit in obsidian and Atlas olive built for Corniche endurance runs.</p>
+          </div>
+          <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-olive">Running</span>
+            <button type="button" data-add-bag="Ultraboost Atlas" class="magnetic-btn px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+              <span data-design-text-token="label-lg">Add to bag</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+          <div>
+            <div class="tilt-card-media overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2o43gLP2pPkwpJE3G6t_LedxGOmK1Lv3otg1lm6eYJhauf1L-sxHukePoxUNofbL8Yn30wcj2F1Hg3uX9VFsNyD5cUgD7p6rntaPMj-cqLtaj8199aQWxhYvf66bmLXAFtay6dr4EFkGuspe9r0SX6C-gxcejqnSn-xH_DzjOIkZqyqU_opXn1ohs_M1okTNAwIf6YpB6idi2IrFTd6XlZQQ4oiqJqI3CtibXiq31LYIu4vERPO0te0_sIbq6gP0" alt="Adidas Terrazza Mule in sculpted sand foam on zellige tile" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="2425434de19bee5b===../images/product_terrazza_slide.jpg">
+            </div>
+            <header class="flex flex-col gap-unit-1 mb-unit-1">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">950 MAD</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Terrazza Mule</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">Sculpted sand foam recovery slide finished with a brushed metal courtyard clasp.</p>
+          </div>
+          <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-olive">Terrazza</span>
+            <button type="button" data-add-bag="Terrazza Mule" class="magnetic-btn px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+              <span data-design-text-token="label-lg">Add to bag</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let count = 0;
+      const countEl = document.getElementById('block-bag-count');
+
+      if (!reducedMotion) {
+        document.querySelectorAll('.tilt-card').forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            const rect = card.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = 'perspective(850px) rotateX(' + (-y * 10).toFixed(1) + 'deg) rotateY(' + (x * 10).toFixed(1) + 'deg) translateY(-4px)';
+          });
+          card.addEventListener('mouseleave', function () {
+            card.style.transform = 'perspective(850px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+          });
+        });
+
+        document.querySelectorAll('.magnetic-btn').forEach(function (btn) {
+          btn.addEventListener('mousemove', function (e) {
+            const r = btn.getBoundingClientRect();
+            const dx = (e.clientX - r.left - r.width / 2) * 0.2;
+            const dy = (e.clientY - r.top - r.height / 2) * 0.2;
+            btn.style.transform = 'translate(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px)';
+          });
+          btn.addEventListener('mouseleave', function () {
+            btn.style.transform = 'translate(0px, 0px)';
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-add-bag]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          count += 1;
+          if (countEl) countEl.textContent = String(count);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,981 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adidas Morocco — Flagship Landing Page</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52fad3cd8c59f079===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0A0A0A',
+        'on-obsidian': '#F5F1EA',
+        'off-white': '#F5F1EA',
+        'on-off-white': '#0A0A0A',
+        'sand': '#E4D6BE',
+        'on-sand': '#0A0A0A',
+        'terracotta': '#C1663F',
+        'on-terracotta': '#0A0A0A',
+        'majorelle': '#3B4FC4',
+        'on-majorelle': '#FFFFFF',
+        'olive': '#4A5240',
+        'on-olive': '#F5F1EA',
+        'primary': '#3B4FC4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DEE0FF',
+        'on-primary-container': '#000F5D',
+        'secondary': '#C1663F',
+        'on-secondary': '#0A0A0A',
+        'secondary-container': '#FFDBCE',
+        'on-secondary-container': '#370E00',
+        'tertiary': '#4A5240',
+        'on-tertiary': '#F5F1EA',
+        'surface': '#F5F1EA',
+        'on-surface': '#0A0A0A',
+        'surface-container-low': '#EFE1C8',
+        'surface-container': '#E4D6BE',
+        'surface-container-high': '#D2C5AD',
+        'surface-dark': '#0A0A0A',
+        'on-surface-dark': '#F5F1EA',
+        'surface-dark-elevated': '#161616',
+        'on-surface-dark-elevated': '#F5F1EA',
+        'muted-dark': '#9B8F7A',
+        'muted-light': '#4F4634',
+        'outline': '#817662',
+        'outline-dark': '#2E303C',
+        'outline-light': '#D2C5AD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit-1': '8px',
+        'unit-2': '16px',
+        'unit-3': '24px',
+        'unit-4': '32px',
+        'unit-6': '48px',
+        'unit-8': '64px',
+        'unit-12': '96px',
+        'unit-16': '128px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['88px', { lineHeight: '92px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'reveal': '700ms',
+        'float-slow': '3000ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+        'float-slow': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'float-slow': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-bob {
+      animation: bob 3s ease-in-out infinite;
+    }
+
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 28s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes pin-pulse {
+      0% { transform: scale(0.9); opacity: 0.45; }
+      70% { transform: scale(1.65); opacity: 0; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    .pin-halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pin-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .text-stroke-dark {
+      -webkit-text-stroke: 1.5px #0A0A0A;
+      color: transparent;
+    }
+    .text-stroke-light {
+      -webkit-text-stroke: 1.5px #F5F1EA;
+      color: transparent;
+    }
+
+    .film-grain {
+      background-image: radial-gradient(rgba(245, 241, 234, 0.06) 1px, transparent 0);
+      background-size: 3px 3px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-bob, .animate-marquee, .pin-halo {
+        animation: none !important;
+      }
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-on-obsidian font-body antialiased selection:bg-majorelle selection:text-on-majorelle overflow-x-hidden">
+
+  <!-- Skip Link -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-unit-2 focus:left-unit-2 focus:z-50 focus:px-unit-3 focus:py-unit-2 focus:rounded focus:bg-majorelle focus:text-on-majorelle font-label text-label-lg uppercase">
+    Skip to content
+  </a>
+
+  <!-- Preloader Curtain Overlay (hidden by default so initial viewport is immediately accessible; triggerable via Replay Intro) -->
+  <div id="preloader-overlay" class="fixed inset-0 z-50 bg-obsidian text-on-obsidian flex flex-col items-center justify-center gap-unit-4 transition-transform duration-reveal ease-reveal pointer-events-none -translate-y-full" aria-hidden="true">
+    <div class="flex items-end gap-unit-1 h-16" aria-hidden="true">
+      <span class="w-3 h-6 bg-off-white transition-transform duration-reveal ease-reveal" id="stripe-1"></span>
+      <span class="w-3 h-10 bg-terracotta transition-transform duration-reveal ease-reveal" id="stripe-2"></span>
+      <span class="w-3 h-14 bg-majorelle transition-transform duration-reveal ease-reveal" id="stripe-3"></span>
+    </div>
+    <div class="flex items-baseline gap-unit-2">
+      <span class="font-display text-display-lg tabular-nums" id="preloader-counter">000</span>
+      <span class="font-label text-label-sm uppercase text-muted-dark">Casablanca — Marrakech</span>
+    </div>
+  </div>
+
+  <!-- 1. Sticky Navigation -->
+  <header id="site-header" class="sticky top-0 z-40 border-b border-outline-dark bg-obsidian/90 backdrop-blur-md transition-colors duration-micro">
+    <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4 h-20 flex items-center justify-between gap-unit-3">
+      <!-- Brand Mark: Three Stripes + Wordmark -->
+      <a href="#hero" class="flex items-center gap-unit-1 md:gap-unit-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-majorelle rounded-sm shrink-0" aria-label="Adidas Morocco Home">
+        <svg width="28" height="20" viewBox="0 0 32 24" fill="none" aria-hidden="true">
+          <path d="M2 22L7 14H12L7 22H2Z" fill="#F5F1EA"></path>
+          <path d="M11 22L18 9H23L16 22H11Z" fill="#F5F1EA"></path>
+          <path d="M20 22L29 4H32V8L25 22H20Z" fill="#3B4FC4"></path>
+        </svg>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-on-obsidian whitespace-nowrap">adidas morocco</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-unit-4">
+        <a href="#collection" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle rounded-sm">Collection</a>
+        <a href="#zellige" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle rounded-sm">Craft</a>
+        <a href="#experience" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle rounded-sm">Experience</a>
+        <a href="#store-locator" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle rounded-sm">Stores</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-unit-1 md:gap-unit-2 shrink-0">
+        <button id="bag-pill" type="button" aria-label="Shopping bag items" class="inline-flex items-center gap-unit-1 px-unit-2 py-unit-1 rounded border border-outline-dark bg-surface-dark-elevated text-on-surface-dark-elevated font-label text-label-sm uppercase tabular-nums">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="bag-count" data-design-text-token="label-sm">0</span>
+        </button>
+
+        <a href="#store-locator" class="inline-flex items-center justify-center px-unit-2 md:px-unit-3 py-unit-1 rounded bg-terracotta text-on-terracotta font-label text-label-sm uppercase tracking-wider whitespace-nowrap transition-transform duration-micro ease-micro hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-majorelle">
+          <span data-design-text-token="label-sm">Visit flagship</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="min-h-screen">
+
+    <!-- 2. Hero Section -->
+    <section id="hero" class="relative bg-obsidian text-on-obsidian overflow-hidden border-b border-outline-dark">
+      <div id="hero-3d-canvas" class="pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"></div>
+      <div class="film-grain pointer-events-none absolute inset-0" aria-hidden="true"></div>
+
+      <!-- Subtle Moorish Arch Wireframe Silhouette -->
+      <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-20" viewBox="0 0 1440 820" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M480 820V380C480 225.36 587.452 100 720 100C852.548 100 960 225.36 960 380V820" stroke="#3B4FC4" stroke-width="1"></path>
+        <path d="M540 820V395C540 265.213 620.589 160 720 160C819.411 160 900 265.213 900 395V820" stroke="#E4D6BE" stroke-width="0.75" stroke-dasharray="6 6"></path>
+      </svg>
+
+      <div class="relative max-w-[1440px] mx-auto px-unit-2 md:px-unit-4 py-unit-8 md:py-unit-12 grid grid-cols-1 lg:grid-cols-12 gap-unit-6 items-center">
+        <!-- Left Copy Column -->
+        <div class="lg:col-span-6 flex flex-col items-start gap-unit-3 z-10">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-sand">
+            Adidas Flagship — Marrakech, Morocco.
+          </span>
+
+          <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl uppercase text-on-obsidian text-balance">
+            Built for the streets of Casablanca.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-dark max-w-prose text-pretty">
+            Performance meets the Medina. A tactile sneaker gallery inside a modern Moroccan riad, uniting athletic minimalism with glazed zellige geometry.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-unit-2 pt-unit-1">
+            <a href="#collection" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-unit-4 py-unit-2 rounded bg-terracotta text-on-terracotta font-label text-label-lg uppercase tracking-widest transition-transform duration-micro ease-micro hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-majorelle">
+              <span data-design-text-token="label-lg">Explore collection</span>
+            </a>
+
+            <a href="#experience" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-unit-1 px-unit-3 py-unit-2 rounded border border-outline-dark bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-widest transition-colors duration-micro ease-micro hover:bg-majorelle hover:border-majorelle hover:text-on-majorelle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-majorelle">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">architecture</span>
+              <span data-design-text-token="label-lg">Inside the riad</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 3D Floating Sneaker Stage -->
+        <div class="lg:col-span-6 relative flex flex-col items-center justify-center" id="hero-stage">
+          <!-- Majorelle Rim Light Glow -->
+          <div class="pointer-events-none absolute w-80 h-80 rounded-full bg-majorelle/25 blur-3xl" aria-hidden="true"></div>
+
+          <div id="hero-sneaker-tilt" class="relative w-full max-w-xl animate-bob transition-transform duration-micro ease-micro">
+            <div class="rounded-lg overflow-hidden border border-outline-dark bg-surface-dark-elevated">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfJHn_A_CScXj9-N6ccXT-8wBay1TCJNWpnv6KFcwKE4zMlX8lp_XS2iAYdZdV6XZ2Q0YuATppDi5hTCO6e3HPPJQBAufQQmA1GSSa7iM00A1V7BfKayETIHhHrh_n8xnXuj7mEta9VrEdWfkbkXwzW-chSQwhPHfQ7S5WAXoHjD4CPB87pjKzmxvOAC8HttS86zMW4hVn9XLFyvDaFzcn3crMw4gAV95yLEVoNuQs3PmPTVOr" alt="Adidas Morocco flagship limited edition sneaker floating with Majorelle blue rim lighting" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="970ff3340fed4b8a===../../images/hero_sneaker.jpg">
+            </div>
+            <!-- Interactive 3D Pose Indicator -->
+            <div class="mt-unit-2 flex items-center justify-between px-unit-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-dark">3D Gallery View · Move cursor to tilt</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-sand tabular-nums" id="hero-tilt-readout">0° / 0°</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4 pb-unit-4 flex items-center justify-between border-t border-outline-dark pt-unit-3">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-dark">31.6295° N, 7.9811° W</span>
+        <a href="#collection" class="inline-flex items-center gap-unit-1 font-label text-label-sm uppercase text-on-obsidian hover:text-terracotta transition-colors duration-micro">
+          <span data-design-text-token="label-sm">Scroll to discover</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">south</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Marquee Strip -->
+    <section aria-label="Brand categories" class="bg-sand text-on-sand border-b border-outline-light py-unit-3 overflow-hidden">
+      <div class="animate-marquee">
+        <div class="flex items-center gap-unit-4 pr-unit-4">
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase">ORIGINALS</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-terracotta" aria-hidden="true">•</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase text-stroke-dark">RUNNING</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-majorelle" aria-hidden="true">•</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase">FOOTBALL</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-terracotta" aria-hidden="true">•</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase text-stroke-dark">TERRAZZA</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-majorelle" aria-hidden="true">•</span>
+        </div>
+        <div class="flex items-center gap-unit-4 pr-unit-4" aria-hidden="true">
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase">ORIGINALS</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-terracotta">•</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase text-stroke-dark">RUNNING</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-majorelle">•</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase">FOOTBALL</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-terracotta">•</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg uppercase text-stroke-dark">TERRAZZA</span>
+          <span class="font-display text-display-lg-mobile md:text-display-lg text-majorelle">•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Collection Grid -->
+    <section id="collection" class="bg-surface text-on-surface py-unit-12 border-b border-outline-light">
+      <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-unit-3 mb-unit-6">
+          <div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-majorelle">Flagship Capsule</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface mt-unit-1">
+              Medina Gallery Editions
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light max-w-md text-pretty">
+            Four silhouettes reimagined in Atlas suede, glazed terracotta leather, and Majorelle blue accents. Available exclusively at Casablanca and Marrakech flagships.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-unit-3 items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+            <div>
+              <div class="overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUn8MHikE-XTj8GmzUOH2jooNtz53LZWqD8dZKmj_bGGUSbQazY_KVr6GPTT5zsDnD1FfOtekxwOg7xQXmYzNf23WcY4pvixc2vAM2nH5WVrcGQPdiia_CVheKvDNBxpky_NfTFMxNryoFYwg2onyUhjOHju7W2D_K49_T773QJKlKhqT7dFE8McAk5SKHnMmKOHYX9Wmz65O-9fxCQnBDiZhwP2LVMannorxEUxJG1tBP27SzEncoQnfpyR2w" alt="Adidas Samba Medina in warm Moroccan sand suede with terracotta stripes" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="f5398ddee877cc08===../../images/product_samba_medina.jpg">
+              </div>
+              <header class="flex flex-col gap-unit-1 mb-unit-1">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">1,450 MAD</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Samba Medina</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">
+                Sand suede upper with glazed terracotta three-stripes and natural gum sole.
+              </p>
+            </div>
+            <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-olive">Originals</span>
+              <button type="button" data-add-bag="Samba Medina" class="px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+            <div>
+              <div class="overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTr4-WEbrKGcRJzCGAGpLCfFrnNGrgPbcHK36IdQnb8rBVucgSeKabjuhyNCx6YVqOat5DZ62z4y2CzdeyfQbec0wFdMj4uaG4GqOH3kNZctbCDLU0hN6KENFH4_rZJVBZIAshN07SBlx5XHlP6rHr2_MDViOUBs2v8cFnS-ikCk3GfzaIdkKTNCqnADO-n-fFrqn-eKiDh_6t1baPeUYZDwXNAMwLVoEYyYOiAQ6UdB1H7hpVhc9hP3zF_soilSAYwgQ" alt="Adidas Gazelle Majorelle in deep Majorelle blue suede with off-white stripes" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="e9fdb0766a9e18df===../../images/product_gazelle_majorelle.jpg">
+              </div>
+              <header class="flex flex-col gap-unit-1 mb-unit-1">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">1,350 MAD</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Gazelle Majorelle</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">
+                Cobalt Majorelle suede inspired by Jardin Majorelle with off-white leather lining.
+              </p>
+            </div>
+            <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-majorelle">Originals</span>
+              <button type="button" data-add-bag="Gazelle Majorelle" class="px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+            <div>
+              <div class="overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwu2atq17-Yu_64NS933M3GP9XL57jTthft9bpjLNp_kwD_vhdklEJEOt1miuSk9NDp9mlIjLQhiIzU-e3CVr5Lxx7wz8FdktQfkdgEfdVMjra4Z7he9K3hWLsh3kkUHGrJLCewuYxZHQrFSjOjJomgj8C13OMSKiWEpBtsN_x-80850kfCE0cqIpHdH5tqvp2e5AqcdFnzZ9YMl5rxDd0aF6td5FNbKO2kHBaObrqe8VkE1WAxvRipft86ZjNTFAHNg" alt="Adidas Ultraboost Atlas in matte obsidian and Atlas olive knit" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="e9d5076ce9ee303f===../../images/product_ultraboost_atlas.jpg">
+              </div>
+              <header class="flex flex-col gap-unit-1 mb-unit-1">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">2,100 MAD</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Ultraboost Atlas</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">
+                Engineered Primeknit in obsidian and Atlas olive built for Corniche endurance runs.
+              </p>
+            </div>
+            <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-olive">Running</span>
+              <button type="button" data-add-bag="Ultraboost Atlas" class="px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card flex flex-col justify-between p-unit-2 rounded border border-outline-light bg-surface-container-low transition-transform duration-micro ease-micro">
+            <div>
+              <div class="overflow-hidden rounded mb-unit-2 border border-outline-light bg-sand">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2o43gLP2pPkwpJE3G6t_LedxGOmK1Lv3otg1lm6eYJhauf1L-sxHukePoxUNofbL8Yn30wcj2F1Hg3uX9VFsNyD5cUgD7p6rntaPMj-cqLtaj8199aQWxhYvf66bmLXAFtay6dr4EFkGuspe9r0SX6C-gxcejqnSn-xH_DzjOIkZqyqU_opXn1ohs_M1okTNAwIf6YpB6idi2IrFTd6XlZQQ4oiqJqI3CtibXiq31LYIu4vERPO0te0_sIbq6gP0" alt="Adidas Terrazza Mule in sculpted sand foam on zellige tile" class="w-full aspect-[3/4] object-cover transition-transform duration-reveal ease-reveal hover:scale-105" data-stitch-original-src="2425434de19bee5b===../../images/product_terrazza_slide.jpg">
+              </div>
+              <header class="flex flex-col gap-unit-1 mb-unit-1">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-muted-light">950 MAD</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Terrazza Mule</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light mb-unit-3">
+                Sculpted sand foam recovery slide finished with a brushed metal courtyard clasp.
+              </p>
+            </div>
+            <footer class="pt-unit-2 border-t border-outline-light flex items-center justify-between gap-unit-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-olive">Terrazza</span>
+              <button type="button" data-add-bag="Terrazza Mule" class="px-unit-2 py-unit-1 rounded bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-wider hover:bg-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+                <span data-design-text-token="label-lg">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Zellige Wall -->
+    <section id="zellige" class="relative bg-obsidian text-on-obsidian py-unit-16 overflow-hidden border-b border-outline-dark">
+      <canvas id="zellige-canvas" aria-label="Interactive 8-point star Moroccan zellige tile wall" class="absolute inset-0 w-full h-full"></canvas>
+
+      <div class="relative z-10 max-w-[1440px] mx-auto px-unit-2 md:px-unit-4 pointer-events-none">
+        <div class="max-w-2xl bg-obsidian/85 backdrop-blur-sm p-unit-4 md:p-unit-6 rounded border border-outline-dark">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-terracotta">Zellige Geometry</span>
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-obsidian mt-unit-1">
+            Crafted in Morocco.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-dark mt-unit-2 text-pretty">
+            Each flagship houses a bespoke glazed zellige installation by Fez master artisans. Move your cursor across the wall to awaken the Majorelle khatam star pattern.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Store Experience (Sticky Arch + Scrolling Features) -->
+    <section id="experience" class="bg-surface text-on-surface py-unit-12 border-b border-outline-light">
+      <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4 grid grid-cols-1 lg:grid-cols-12 gap-unit-6 items-start">
+        <!-- Left Sticky Moorish Arch Visual -->
+        <div class="lg:col-span-5 lg:sticky lg:top-28">
+          <div class="p-unit-3 rounded-t-full border border-outline-light bg-sand">
+            <div class="overflow-hidden rounded-t-full border border-outline-light">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOwPRkthcIzcPhqMJC3a8FUxfIeyCHWBq87zKtv7bCQfkjhgGB3hC9-5dK7gW3pQ2HzsQ1krQUuBfV4So4wrGzNSN9pBvWO3S39zAoW8_VRqmEglREDS28K9xWMHjNEik5UxsYZWoU4rXbXDDxpOWFVct88hxj2InGu5crYVsrIeAdfyxvnBgbXKFXrsjpLOC4BjNMLXmYlCZfqP2BU_Ui-z8Zpbe-HMWkVc3BAJwftk9KnhFvjH3HBvWhvSQ" alt="Adidas Morocco flagship store interior inside a modern Marrakech riad with Moorish arches" class="w-full aspect-[3/4] object-cover" data-stitch-original-src="972d46be5ed64b50===../../images/store_riad_interior.jpg">
+            </div>
+          </div>
+          <div class="mt-unit-2 flex items-center justify-between px-unit-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-light">Riad Architecture · Gueliz</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-majorelle">3 Zones</span>
+          </div>
+        </div>
+
+        <!-- Right Feature Zones -->
+        <div class="lg:col-span-7 flex flex-col gap-unit-4">
+          <div class="mb-unit-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-majorelle">In-Store Experience</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-surface mt-unit-1">
+              More than a retail floor.
+            </h2>
+          </div>
+
+          <!-- Feature 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-unit-4 rounded border border-outline-light bg-surface-container-low">
+            <header class="flex items-center justify-between gap-unit-2 mb-unit-2">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">Customization Bar</h3>
+              <span class="material-symbols-outlined text-majorelle text-title-lg" aria-hidden="true">stylus_note</span>
+            </header>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-light text-pretty">
+              Personalize any pair with laser-engraved Moroccan geometric dubraes, hand-dyed terracotta laces, and bespoke Arabic or Latin monogramming while you wait.
+            </p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-unit-4 rounded border border-outline-light bg-surface-container-low">
+            <header class="flex items-center justify-between gap-unit-2 mb-unit-2">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">Run Lab</h3>
+              <span class="material-symbols-outlined text-majorelle text-title-lg" aria-hidden="true">directions_run</span>
+            </header>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-light text-pretty">
+              High-speed gait analysis and Adizero fitting sessions led by Casablanca marathon pacers, paired with weekly sunrise courtyard run clubs.
+            </p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-unit-4 rounded border border-outline-light bg-surface-container-low">
+            <header class="flex items-center justify-between gap-unit-2 mb-unit-2">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">Heritage Wall</h3>
+              <span class="material-symbols-outlined text-majorelle text-title-lg" aria-hidden="true">museum</span>
+            </header>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-light text-pretty">
+              A rotating archive of classic Adidas terrace silhouettes alongside Moroccan football kits, vintage match posters, and local photographer commissions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Store Locator -->
+    <section id="store-locator" class="bg-sand text-on-sand py-unit-12 border-b border-outline-light">
+      <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-unit-3 mb-unit-6">
+          <div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-majorelle">Morocco Flagships</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-sand mt-unit-1">
+              Find your nearest medina.
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-light">
+            Select a city pin to inspect flagship hours, address, and in-store services.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-4 items-center">
+          <!-- Stylized SVG Map of Morocco -->
+          <div class="lg:col-span-7 p-unit-4 rounded border border-outline-light bg-surface relative">
+            <svg viewBox="0 0 600 440" class="w-full h-auto" role="img" aria-label="Stylized map of Morocco showing Adidas stores in Tangier, Rabat, Casablanca, and Marrakech">
+              <!-- Stylized Morocco Coastline & Contour -->
+              <path d="M295 42 L355 54 L415 88 L465 135 L445 215 L390 280 L300 335 L205 395 L140 385 L155 320 L195 245 L220 185 L255 120 L275 70 Z" fill="#E4D6BE" stroke="#817662" stroke-width="1.5"></path>
+              <path d="M240 160 L370 155 L340 245 L225 270" fill="none" stroke="#D2C5AD" stroke-width="1" stroke-dasharray="4 4"></path>
+
+              <!-- Tangier Pin -->
+              <g class="cursor-pointer store-pin" data-city="tangier" tabindex="0" role="button" aria-label="Tangier Flagship">
+                <circle cx="298" cy="58" r="14" fill="#3B4FC4" class="pin-halo"></circle>
+                <circle cx="298" cy="58" r="6" fill="#0A0A0A" stroke="#F5F1EA" stroke-width="2"></circle>
+                <text x="314" y="62" fill="#0A0A0A" font-family="Inter, sans-serif" font-size="12" font-weight="600">TANGIER</text>
+              </g>
+
+              <!-- Rabat Pin -->
+              <g class="cursor-pointer store-pin" data-city="rabat" tabindex="0" role="button" aria-label="Rabat Store">
+                <circle cx="262" cy="128" r="14" fill="#3B4FC4" class="pin-halo"></circle>
+                <circle cx="262" cy="128" r="6" fill="#0A0A0A" stroke="#F5F1EA" stroke-width="2"></circle>
+                <text x="278" y="132" fill="#0A0A0A" font-family="Inter, sans-serif" font-size="12" font-weight="600">RABAT</text>
+              </g>
+
+              <!-- Casablanca Pin -->
+              <g class="cursor-pointer store-pin" data-city="casablanca" tabindex="0" role="button" aria-label="Casablanca Flagship">
+                <circle cx="235" cy="168" r="18" fill="#3B4FC4" class="pin-halo"></circle>
+                <circle cx="235" cy="168" r="7" fill="#3B4FC4" stroke="#F5F1EA" stroke-width="2"></circle>
+                <text x="253" y="172" fill="#0A0A0A" font-family="Inter, sans-serif" font-size="13" font-weight="600">CASABLANCA</text>
+              </g>
+
+              <!-- Marrakech Pin -->
+              <g class="cursor-pointer store-pin" data-city="marrakech" tabindex="0" role="button" aria-label="Marrakech Riad Flagship">
+                <circle cx="230" cy="255" r="16" fill="#C1663F" class="pin-halo"></circle>
+                <circle cx="230" cy="255" r="7" fill="#C1663F" stroke="#0A0A0A" stroke-width="2"></circle>
+                <text x="248" y="259" fill="#0A0A0A" font-family="Inter, sans-serif" font-size="13" font-weight="600">MARRAKECH</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Active Store Address Card -->
+          <div class="lg:col-span-5 flex flex-col gap-unit-2">
+            <!-- City Selector Tabs -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-unit-1" role="tablist" aria-label="Store cities">
+              <button type="button" data-city-tab="casablanca" class="px-unit-2 py-unit-1 rounded border border-obsidian bg-obsidian text-on-obsidian font-label text-label-sm uppercase">Casablanca</button>
+              <button type="button" data-city-tab="marrakech" class="px-unit-2 py-unit-1 rounded border border-outline-light bg-surface text-on-surface font-label text-label-sm uppercase hover:border-majorelle">Marrakech</button>
+              <button type="button" data-city-tab="rabat" class="px-unit-2 py-unit-1 rounded border border-outline-light bg-surface text-on-surface font-label text-label-sm uppercase hover:border-majorelle">Rabat</button>
+              <button type="button" data-city-tab="tangier" class="px-unit-2 py-unit-1 rounded border border-outline-light bg-surface text-on-surface font-label text-label-sm uppercase hover:border-majorelle">Tangier</button>
+            </div>
+
+            <article id="store-detail-card" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-unit-4 rounded border border-outline-light bg-surface text-on-surface">
+              <header class="mb-unit-2 border-b border-outline-light pb-unit-2">
+                <span id="store-badge" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-majorelle">Flagship · Originals &amp; Run Lab</span>
+                <h3 id="store-name" data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface mt-unit-1">Casablanca Flagship</h3>
+              </header>
+              <div class="flex flex-col gap-unit-2 mb-unit-3">
+                <p id="store-address" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">142 Boulevard d&#39;Anfa, Racine, Casablanca 20050</p>
+                <p id="store-hours" data-design-text-token="body-md" class="font-body text-body-md text-muted-light tabular-nums">Mon – Sun · 10:00 – 22:00</p>
+              </div>
+              <a href="#store-locator" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-unit-1 px-unit-3 py-unit-2 rounded border border-obsidian bg-obsidian text-on-obsidian font-label text-label-lg uppercase tracking-widest hover:bg-majorelle hover:border-majorelle hover:text-on-majorelle transition-colors duration-micro focus-visible:outline focus-visible:outline-2 focus-visible:outline-majorelle">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                <span data-design-text-token="label-lg">Get directions</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="bg-obsidian text-on-obsidian py-unit-12">
+    <div class="max-w-[1440px] mx-auto px-unit-2 md:px-unit-4">
+      <!-- Outlined Wordmark -->
+      <div class="mb-unit-6 overflow-hidden">
+        <p class="font-display text-display-lg-mobile md:text-display-xl uppercase text-stroke-light tracking-tight">
+          ADIDAS MOROCCO
+        </p>
+        <p data-design-text-token="title-lg" class="font-title text-title-lg text-terracotta mt-unit-1">
+          Three stripes. One medina.
+        </p>
+      </div>
+
+      <!-- Three-Stripe Divider -->
+      <div class="grid grid-cols-3 gap-unit-1 h-1 mb-unit-6" aria-hidden="true">
+        <div class="bg-off-white"></div>
+        <div class="bg-terracotta"></div>
+        <div class="bg-majorelle"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-unit-6 items-start">
+        <!-- Newsletter -->
+        <div class="md:col-span-6">
+          <form id="newsletter-form" class="flex flex-col sm:flex-row items-stretch sm:items-end gap-unit-2 max-w-lg">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex flex-col gap-unit-1">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-on-obsidian">Drop alerts</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-unit-2 text-muted-dark text-title-md">mail</span>
+                <input id="newsletter-email" type="email" required placeholder="you@example.com" inputmode="email" class="w-full pl-unit-6 pr-unit-2 py-unit-2 rounded border border-outline-dark bg-surface-dark-elevated text-on-surface-dark-elevated font-body text-body-md placeholder:text-muted-dark focus:border-majorelle focus:ring-1 focus:ring-majorelle">
+              </div>
+            </label>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-unit-4 py-unit-2 rounded bg-terracotta text-on-terracotta font-label text-label-lg uppercase tracking-widest transition-transform duration-micro ease-micro hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-majorelle">
+              <span data-design-text-token="label-lg">Join the list</span>
+            </button>
+          </form>
+          <p id="newsletter-status" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-dark mt-unit-2">
+            Casablanca · Marrakech · Rabat · Tangier
+          </p>
+        </div>
+
+        <!-- Links & Replay Intro -->
+        <div class="md:col-span-6 flex flex-wrap items-center md:justify-end gap-unit-4">
+          <a href="#collection" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro">Collection</a>
+          <a href="#zellige" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro">Zellige</a>
+          <a href="#experience" class="font-label text-label-lg uppercase text-muted-dark hover:text-on-obsidian transition-colors duration-micro">Riad</a>
+          <button id="replay-intro-btn" type="button" class="font-label text-label-lg uppercase text-terracotta hover:text-on-obsidian transition-colors duration-micro">
+            Replay intro
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="bag-toast" role="status" aria-live="polite" class="fixed bottom-unit-3 right-unit-3 z-50 px-unit-3 py-unit-2 rounded border border-outline-dark bg-obsidian text-on-obsidian font-label text-label-lg uppercase opacity-0 pointer-events-none transition-opacity duration-micro">
+    Added to bag
+  </div>
+
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Hero Sneaker Mouse-Parallax Tilt
+      const stage = document.getElementById('hero-stage');
+      const sneakerTilt = document.getElementById('hero-sneaker-tilt');
+      const tiltReadout = document.getElementById('hero-tilt-readout');
+      if (stage && sneakerTilt && !reducedMotion) {
+        stage.addEventListener('mousemove', function (e) {
+          const rect = stage.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          const rotY = (x * 16).toFixed(1);
+          const rotX = (-y * 16).toFixed(1);
+          sneakerTilt.style.transform = 'perspective(900px) rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg)';
+          if (tiltReadout) tiltReadout.textContent = rotX + '° / ' + rotY + '°';
+        });
+        stage.addEventListener('mouseleave', function () {
+          sneakerTilt.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+          if (tiltReadout) tiltReadout.textContent = '0° / 0°';
+        });
+      }
+
+      // 2. Product Card 3D Tilt
+      if (!reducedMotion) {
+        document.querySelectorAll('.tilt-card').forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            const rect = card.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = 'perspective(800px) rotateX(' + (-y * 8).toFixed(1) + 'deg) rotateY(' + (x * 8).toFixed(1) + 'deg) translateY(-4px)';
+          });
+          card.addEventListener('mouseleave', function () {
+            card.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+          });
+        });
+      }
+
+      // 3. Bag Counter & Toast
+      let bagCount = 0;
+      const bagCountEl = document.getElementById('bag-count');
+      const toastEl = document.getElementById('bag-toast');
+      let toastTimer = null;
+
+      document.querySelectorAll('[data-add-bag]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          if (bagCountEl) bagCountEl.textContent = String(bagCount);
+          const name = btn.getAttribute('data-add-bag') || 'Item';
+          if (toastEl) {
+            toastEl.textContent = name + ' added to bag';
+            toastEl.classList.remove('opacity-0');
+            toastEl.classList.add('opacity-100');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+              toastEl.classList.remove('opacity-100');
+              toastEl.classList.add('opacity-0');
+            }, 2200);
+          }
+        });
+      });
+
+      // 4. Interactive Zellige 8-Point Star Canvas
+      const canvas = document.getElementById('zellige-canvas');
+      if (canvas && canvas.getContext) {
+        const ctx = canvas.getContext('2d');
+        let mouseX = -999;
+        let mouseY = -999;
+
+        function resizeCanvas() {
+          const rect = canvas.parentElement.getBoundingClientRect();
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = rect.width * dpr;
+          canvas.height = rect.height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          drawZellige(rect.width, rect.height);
+        }
+
+        function drawStar(cx, cy, r, glow) {
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.strokeStyle = glow > 0.15 ? 'rgba(59, 79, 196, ' + (0.28 + glow * 0.72) + ')' : 'rgba(228, 214, 190, 0.18)';
+          ctx.lineWidth = glow > 0.15 ? 1.5 : 1;
+          const scale = 1 + glow * 0.18;
+          ctx.scale(scale, scale);
+
+          // Two rotated squares forming an 8-point khatam star
+          for (let i = 0; i < 2; i++) {
+            ctx.save();
+            ctx.rotate((i * Math.PI) / 4);
+            ctx.strokeRect(-r, -r, r * 2, r * 2);
+            ctx.restore();
+          }
+          ctx.restore();
+        }
+
+        function drawZellige(w, h) {
+          ctx.clearRect(0, 0, w, h);
+          const step = 68;
+          for (let y = step / 2; y < h + step; y += step) {
+            for (let x = step / 2; x < w + step; x += step) {
+              const dx = x - mouseX;
+              const dy = y - mouseY;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              const glow = Math.max(0, 1 - dist / 220);
+              drawStar(x, y, 18, glow);
+            }
+          }
+        }
+
+        canvas.parentElement.addEventListener('mousemove', function (e) {
+          if (reducedMotion) return;
+          const rect = canvas.parentElement.getBoundingClientRect();
+          mouseX = e.clientX - rect.left;
+          mouseY = e.clientY - rect.top;
+          drawZellige(rect.width, rect.height);
+        });
+
+        canvas.parentElement.addEventListener('mouseleave', function () {
+          mouseX = -999;
+          mouseY = -999;
+          const rect = canvas.parentElement.getBoundingClientRect();
+          drawZellige(rect.width, rect.height);
+        });
+
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+      }
+
+      // 5. Store Locator Interactive Pins & Tabs
+      const stores = {
+        casablanca: {
+          badge: 'Flagship · Originals & Run Lab',
+          name: 'Casablanca Flagship',
+          address: "142 Boulevard d'Anfa, Racine, Casablanca 20050",
+          hours: 'Mon – Sun · 10:00 – 22:00'
+        },
+        marrakech: {
+          badge: 'Riad Flagship · Customization Bar & Zellige Wall',
+          name: 'Marrakech Riad',
+          address: '88 Avenue Mohammed V, Gueliz, Marrakech 40000',
+          hours: 'Mon – Sun · 10:00 – 22:30'
+        },
+        rabat: {
+          badge: 'Concept Store · Heritage Wall',
+          name: 'Rabat Agdal',
+          address: '24 Avenue Fal Ould Oumeir, Agdal, Rabat 10090',
+          hours: 'Mon – Sun · 10:00 – 21:30'
+        },
+        tangier: {
+          badge: 'Coastal Hub · Football & Terrazza',
+          name: 'Tangier Corniche',
+          address: '10 Boulevard Mohammed VI, Malabata, Tangier 90000',
+          hours: 'Mon – Sun · 10:30 – 22:00'
+        }
+      };
+
+      function selectCity(city) {
+        const data = stores[city];
+        if (!data) return;
+        document.getElementById('store-badge').textContent = data.badge;
+        document.getElementById('store-name').textContent = data.name;
+        document.getElementById('store-address').textContent = data.address;
+        document.getElementById('store-hours').textContent = data.hours;
+
+        document.querySelectorAll('[data-city-tab]').forEach(function (tab) {
+          const active = tab.getAttribute('data-city-tab') === city;
+          tab.className = active
+            ? 'px-unit-2 py-unit-1 rounded border border-obsidian bg-obsidian text-on-obsidian font-label text-label-sm uppercase'
+            : 'px-unit-2 py-unit-1 rounded border border-outline-light bg-surface text-on-surface font-label text-label-sm uppercase hover:border-majorelle';
+        });
+      }
+
+      document.querySelectorAll('.store-pin').forEach(function (pin) {
+        pin.addEventListener('click', function () {
+          selectCity(pin.getAttribute('data-city'));
+        });
+        pin.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectCity(pin.getAttribute('data-city'));
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-city-tab]').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          selectCity(tab.getAttribute('data-city-tab'));
+        });
+      });
+
+      // 6. Newsletter Form
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterStatus = document.getElementById('newsletter-status');
+      if (newsletterForm && newsletterStatus) {
+        newsletterForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const email = document.getElementById('newsletter-email').value.trim();
+          if (email) {
+            newsletterStatus.textContent = 'Confirmed — drop alerts enabled for ' + email;
+            newsletterStatus.classList.remove('text-muted-dark');
+            newsletterStatus.classList.add('text-terracotta');
+            newsletterForm.reset();
+          }
+        });
+      }
+
+      // 7. Replay Preloader Curtain
+      const replayBtn = document.getElementById('replay-intro-btn');
+      const preloader = document.getElementById('preloader-overlay');
+      const counter = document.getElementById('preloader-counter');
+      if (replayBtn && preloader && counter && !reducedMotion) {
+        replayBtn.addEventListener('click', function () {
+          preloader.classList.remove('-translate-y-full', 'pointer-events-none');
+          preloader.setAttribute('aria-hidden', 'false');
+          let val = 0;
+          const timer = setInterval(function () {
+            val += 5;
+            counter.textContent = String(val).padStart(3, '0');
+            if (val >= 100) {
+              clearInterval(timer);
+              setTimeout(function () {
+                preloader.classList.add('-translate-y-full', 'pointer-events-none');
+                preloader.setAttribute('aria-hidden', 'true');
+              }, 220);
+            }
+          }, 25);
+        });
+      }
+
+      // 8. Three.js Hero 3D Moorish Arch & Floating Geometry (with graceful fallback)
+      const hero3dMount = document.getElementById('hero-3d-canvas');
+      if (hero3dMount && typeof THREE !== 'undefined' && window.innerWidth >= 640) {
+        try {
+          const rect = hero3dMount.getBoundingClientRect();
+          const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          renderer.setSize(rect.width, rect.height);
+          hero3dMount.appendChild(renderer.domElement);
+
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(45, rect.width / Math.max(rect.height, 1), 0.1, 100);
+          camera.position.set(0, 0, 10);
+
+          const group = new THREE.Group();
+          scene.add(group);
+
+          // Wireframe Moorish Arch Torus
+          const archGeo = new THREE.TorusGeometry(3.2, 0.06, 16, 64, Math.PI * 1.25);
+          const archMat = new THREE.MeshStandardMaterial({ color: 0x3B4FC4, emissive: 0x162266, wireframe: true });
+          const archMesh = new THREE.Mesh(archGeo, archMat);
+          archMesh.rotation.z = -Math.PI * 0.125;
+          group.add(archMesh);
+
+          // Inner Sand Ring
+          const innerGeo = new THREE.TorusGeometry(2.4, 0.03, 12, 48);
+          const innerMat = new THREE.MeshBasicMaterial({ color: 0xE4D6BE, wireframe: true, transparent: true, opacity: 0.3 });
+          const innerMesh = new THREE.Mesh(innerGeo, innerMat);
+          group.add(innerMesh);
+
+          // Three-Stripe 3D Monoliths
+          const stripeMat = new THREE.MeshStandardMaterial({ color: 0xC1663F, roughness: 0.3, metalness: 0.6 });
+          for (let i = -1; i <= 1; i++) {
+            const bar = new THREE.Mesh(new THREE.BoxGeometry(0.18, 1.4 + i * 0.35, 0.18), stripeMat);
+            bar.position.set(i * 0.42 - 3.6, -1.4 + i * 0.18, 0.5);
+            bar.rotation.z = -0.32;
+            group.add(bar);
+          }
+
+          const majorelleLight = new THREE.PointLight(0x3B4FC4, 2.2, 25);
+          majorelleLight.position.set(4, 3, 6);
+          scene.add(majorelleLight);
+          const warmLight = new THREE.PointLight(0xC1663F, 1.4, 20);
+          warmLight.position.set(-5, -2, 5);
+          scene.add(warmLight);
+          scene.add(new THREE.AmbientLight(0xF5F1EA, 0.35));
+
+          let scrollProgress = 0;
+          window.addEventListener('scroll', function () {
+            const heroH = Math.max(hero3dMount.parentElement.offsetHeight, 1);
+            scrollProgress = Math.min(1, Math.max(0, window.scrollY / heroH));
+          }, { passive: true });
+
+          window.addEventListener('resize', function () {
+            const r = hero3dMount.getBoundingClientRect();
+            camera.aspect = r.width / Math.max(r.height, 1);
+            camera.updateProjectionMatrix();
+            renderer.setSize(r.width, r.height);
+          });
+
+          function animateHero(t) {
+            if (!reducedMotion) {
+              group.rotation.y = scrollProgress * Math.PI + Math.sin((t || 0) * 0.0004) * 0.18;
+              group.rotation.x = Math.cos((t || 0) * 0.0003) * 0.08;
+            }
+            renderer.render(scene, camera);
+            if (!reducedMotion) requestAnimationFrame(animateHero);
+          }
+          animateHero(0);
+        } catch (err) {
+          // Graceful SVG fallback already rendered beneath
+        }
+      }
+
+      // 9. Magnetic Hover on Primary Buttons
+      if (!reducedMotion) {
+        document.querySelectorAll('[data-component-id="button-primary"]').forEach(function (btn) {
+          btn.addEventListener('mousemove', function (e) {
+            const r = btn.getBoundingClientRect();
+            const dx = (e.clientX - r.left - r.width / 2) * 0.15;
+            const dy = (e.clientY - r.top - r.height / 2) * 0.15;
+            btn.style.transform = 'translate(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px)';
+          });
+          btn.addEventListener('mouseleave', function () {
+            btn.style.transform = 'translate(0px, 0px)';
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

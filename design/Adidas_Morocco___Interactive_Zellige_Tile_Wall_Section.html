@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adidas Morocco — Interactive Zellige Tile Wall Section</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52fad3cd8c59f079===../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0A0A0A',
+        'on-obsidian': '#F5F1EA',
+        'off-white': '#F5F1EA',
+        'on-off-white': '#0A0A0A',
+        'sand': '#E4D6BE',
+        'on-sand': '#0A0A0A',
+        'terracotta': '#C1663F',
+        'on-terracotta': '#0A0A0A',
+        'majorelle': '#3B4FC4',
+        'on-majorelle': '#FFFFFF',
+        'olive': '#4A5240',
+        'on-olive': '#F5F1EA',
+        'primary': '#3B4FC4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DEE0FF',
+        'on-primary-container': '#000F5D',
+        'secondary': '#C1663F',
+        'on-secondary': '#0A0A0A',
+        'secondary-container': '#FFDBCE',
+        'on-secondary-container': '#370E00',
+        'tertiary': '#4A5240',
+        'on-tertiary': '#F5F1EA',
+        'surface': '#F5F1EA',
+        'on-surface': '#0A0A0A',
+        'surface-container-low': '#EFE1C8',
+        'surface-container': '#E4D6BE',
+        'surface-container-high': '#D2C5AD',
+        'surface-dark': '#0A0A0A',
+        'on-surface-dark': '#F5F1EA',
+        'surface-dark-elevated': '#161616',
+        'on-surface-dark-elevated': '#F5F1EA',
+        'muted-dark': '#9B8F7A',
+        'muted-light': '#4F4634',
+        'outline': '#817662',
+        'outline-dark': '#2E303C',
+        'outline-light': '#D2C5AD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit-1': '8px',
+        'unit-2': '16px',
+        'unit-3': '24px',
+        'unit-4': '32px',
+        'unit-6': '48px',
+        'unit-8': '64px',
+        'unit-12': '96px',
+        'unit-16': '128px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['88px', { lineHeight: '92px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'reveal': '700ms',
+        'float-slow': '3000ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+        'float-slow': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'float-slow': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-on-obsidian font-body antialiased m-0 p-0">
+  <section id="zellige-block" class="relative bg-obsidian text-on-obsidian py-unit-16 overflow-hidden">
+    <div id="zellige-3d-mount" class="absolute inset-0 w-full h-full" aria-label="Interactive 3D Moroccan 8-point star zellige tile wall"></div>
+
+    <div class="relative z-10 max-w-[1440px] mx-auto px-unit-2 md:px-unit-4 pointer-events-none">
+      <div class="max-w-2xl bg-obsidian/85 backdrop-blur-sm p-unit-4 md:p-unit-6 rounded border border-outline-dark">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-terracotta">Zellige 3D Geometry</span>
+        <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-obsidian mt-unit-1">
+          Crafted in Morocco.
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-dark mt-unit-2 text-pretty">
+          Instanced 8-point khatam star tiles respond to cursor proximity with 3D extrusion and a Majorelle blue emissive pulse.
+        </p>
+        <div class="mt-unit-3 flex items-center gap-unit-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-sand" id="zellige-mode-label">3D WebGL Instanced Grid · Move cursor</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      const mount = document.getElementById('zellige-3d-mount');
+      const modeLabel = document.getElementById('zellige-mode-label');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!mount) return;
+
+      let pointerX = 0;
+      let pointerY = 0;
+      let hasPointer = false;
+
+      function init2DFallback() {
+        if (modeLabel) modeLabel.textContent = 'Interactive Khatam Grid · Move cursor';
+        const canvas = document.createElement('canvas');
+        canvas.className = 'w-full h-full block';
+        mount.innerHTML = '';
+        mount.appendChild(canvas);
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        function render() {
+          const rect = mount.getBoundingClientRect();
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = rect.width * dpr;
+          canvas.height = rect.height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          ctx.clearRect(0, 0, rect.width, rect.height);
+          const step = 68;
+          const mx = hasPointer ? (pointerX * 0.5 + 0.5) * rect.width : -999;
+          const my = hasPointer ? (-pointerY * 0.5 + 0.5) * rect.height : -999;
+          for (let y = step / 2; y < rect.height + step; y += step) {
+            for (let x = step / 2; x < rect.width + step; x += step) {
+              const dist = Math.hypot(x - mx, y - my);
+              const glow = Math.max(0, 1 - dist / 240);
+              ctx.save();
+              ctx.translate(x, y);
+              ctx.scale(1 + glow * 0.22, 1 + glow * 0.22);
+              ctx.strokeStyle = glow > 0.15 ? 'rgba(59, 79, 196, ' + (0.3 + glow * 0.7) + ')' : 'rgba(228, 214, 190, 0.2)';
+              ctx.lineWidth = glow > 0.15 ? 1.75 : 1;
+              for (let i = 0; i < 2; i++) {
+                ctx.save();
+                ctx.rotate((i * Math.PI) / 4);
+                ctx.strokeRect(-18, -18, 36, 36);
+                ctx.restore();
+              }
+              ctx.restore();
+            }
+          }
+        }
+        mount.parentElement.addEventListener('mousemove', function (e) {
+          if (reducedMotion) return;
+          const r = mount.getBoundingClientRect();
+          pointerX = ((e.clientX - r.left) / r.width) * 2 - 1;
+          pointerY = -(((e.clientY - r.top) / r.height) * 2 - 1);
+          hasPointer = true;
+          render();
+        });
+        window.addEventListener('resize', render);
+        render();
+      }
+
+      if (typeof THREE === 'undefined') {
+        init2DFallback();
+        return;
+      }
+
+      try {
+        const rect = mount.getBoundingClientRect();
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(rect.width, rect.height);
+        mount.appendChild(renderer.domElement);
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(45, rect.width / Math.max(rect.height, 1), 0.1, 100);
+        camera.position.z = 14;
+
+        const ambient = new THREE.AmbientLight(0xF5F1EA, 0.45);
+        scene.add(ambient);
+        const rimLight = new THREE.PointLight(0x3B4FC4, 2.4, 24);
+        rimLight.position.set(0, 0, 6);
+        scene.add(rimLight);
+        const warmLight = new THREE.DirectionalLight(0xC1663F, 0.9);
+        warmLight.position.set(-6, 6, 8);
+        scene.add(warmLight);
+
+        // 8-point khatam star shape
+        const starShape = new THREE.Shape();
+        const points = 16;
+        for (let i = 0; i <= points; i++) {
+          const angle = (i / points) * Math.PI * 2;
+          const radius = i % 2 === 0 ? 0.56 : 0.34;
+          const x = Math.cos(angle) * radius;
+          const y = Math.sin(angle) * radius;
+          if (i === 0) starShape.moveTo(x, y);
+          else starShape.lineTo(x, y);
+        }
+        const geo = new THREE.ExtrudeGeometry(starShape, { depth: 0.14, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 2 });
+        const mat = new THREE.MeshStandardMaterial({ color: 0x161616, roughness: 0.25, metalness: 0.55 });
+
+        const cols = 16;
+        const rows = 8;
+        const count = cols * rows;
+        const mesh = new THREE.InstancedMesh(geo, mat, count);
+        scene.add(mesh);
+
+        const dummy = new THREE.Object3D();
+        const baseColor = new THREE.Color(0x2E303C);
+        const majorelleColor = new THREE.Color(0x3B4FC4);
+        const terracottaColor = new THREE.Color(0xC1663F);
+        const tempColor = new THREE.Color();
+
+        function updateInstances(time) {
+          const wx = pointerX * 10;
+          const wy = pointerY * 5;
+          rimLight.position.set(wx, wy, 5);
+          let idx = 0;
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              const x = (c - (cols - 1) / 2) * 1.38;
+              const y = (r - (rows - 1) / 2) * 1.38;
+              const dist = hasPointer ? Math.hypot(x - wx, y - wy) : 99;
+              const proximity = Math.max(0, 1 - dist / 4.2);
+              const wave = reducedMotion ? 0 : Math.sin(time * 0.0015 + c * 0.4 + r * 0.4) * 0.08;
+
+              dummy.position.set(x, y, proximity * 1.15 + wave);
+              dummy.rotation.set(
+                hasPointer ? (y - wy) * proximity * 0.14 : 0,
+                hasPointer ? (wx - x) * proximity * 0.14 : 0,
+                proximity * 0.35 + (reducedMotion ? 0 : wave * 0.4)
+              );
+              const s = 1 + proximity * 0.32;
+              dummy.scale.set(s, s, 1 + proximity * 0.6);
+              dummy.updateMatrix();
+              mesh.setMatrixAt(idx, dummy.matrix);
+
+              tempColor.copy(baseColor).lerp(proximity > 0.55 ? majorelleColor : terracottaColor, proximity);
+              mesh.setColorAt(idx, tempColor);
+              idx++;
+            }
+          }
+          mesh.instanceMatrix.needsUpdate = true;
+          if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+        }
+
+        mount.parentElement.addEventListener('mousemove', function (e) {
+          if (reducedMotion) return;
+          const r = mount.getBoundingClientRect();
+          pointerX = ((e.clientX - r.left) / r.width) * 2 - 1;
+          pointerY = -(((e.clientY - r.top) / r.height) * 2 - 1);
+          hasPointer = true;
+        });
+        mount.parentElement.addEventListener('mouseleave', function () {
+          hasPointer = false;
+        });
+
+        window.addEventListener('resize', function () {
+          const r = mount.getBoundingClientRect();
+          camera.aspect = r.width / Math.max(r.height, 1);
+          camera.updateProjectionMatrix();
+          renderer.setSize(r.width, r.height);
+        });
+
+        function animate(t) {
+          updateInstances(t || 0);
+          renderer.render(scene, camera);
+          if (!reducedMotion) requestAnimationFrame(animate);
+        }
+        animate(0);
+      } catch (err) {
+        init2DFallback();
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Adidas Morocco — Flagship Store & Zellige Gallery",
+  "description": "Performance meets the Medina. A tactile sneaker gallery inside a modern Moroccan riad, uniting athletic minimalism with glazed zellige geometry across Casablanca, Marrakech, Rabat, and Tangier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
